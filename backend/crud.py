@@ -27,7 +27,6 @@ def create_books(book_df):
 def create_book_df(books: List[RatedBook]) -> pd.DataFrame:
     book_rows = []
     for book in books:
-        print(book, type(book))
         book_rows.append(
             {
                 "ISBN": book.isbn,
